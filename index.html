@@ -1,0 +1,47 @@
+<html>
+	<head>
+		<style>
+			body{
+				text-align:center;
+				}
+			.a1{
+				color:red;
+				font-size:4em;
+				}
+			.b1{
+				color:green;
+				font-size:2em;
+				}
+			#txt1{
+				width:40%;
+				height:20%;
+				background-color:yellow;
+				font-size:3em;
+				color:green;
+				text-align:center;
+				}
+			#sl{
+				width:50%;
+				}
+		</style>
+		<script>
+			function setvalue()
+			{
+			document.getElementById('txt1').value=document.getElementById('sl').value;
+			}
+
+
+		</script>
+	</head>
+	<body>
+		<h1 class='a1'>스마트폰에서 슬라이더 제어</h1>
+		<hr>
+		<br><br><br>
+		<input id='txt1' type='text' value='8888'><br>
+		<br><br><br>
+		<input id='sl' type='range' oninput='setvalue();' min='0' max='10000'>
+		<br><br><br>
+		<hr>
+		<h1 class='b1'>Author:Hong Kildong</h1>
+	</body>
+</html>
